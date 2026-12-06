@@ -19,7 +19,7 @@ Maximum from the originals as listed: **$16,000**. Every page says proceeds "hel
 
 Titles set 5 December; descriptions from the photos. Signatures are visible on five of the six; the artist names need confirming before they go on the page. Orientation notes matter because the gallery frame crops to a tall 2:5 slot.
 
-Pricing confirmed 5 December: the two Worker canvases are $8,000 each; the other works range from $12,000 to $19,000.
+Pricing confirmed 5 December: the two Worker canvases are $8,000 each; the other works range from $12,000 to $28,000.
 
 | # | Working title | What it shows | Photo orientation | Price |
 |---|---|---|---|---|
@@ -29,18 +29,16 @@ Pricing confirmed 5 December: the two Worker canvases are $8,000 each; the other
 | VI | Long Day | Black-and-white figure with a hoe over the shoulder, splatter strokes on grey | Photo is rotated 90°; painting is tall and narrow | $8,000 (confirmed) |
 | VII | Standing Together | Two tall Maasai figures in pink and white, beaded, on a crimson ground | Photo was upside down; corrected | $17,000 (confirmed) |
 | VIII | Pride | Lion and lioness among acacia trees under a pale sun, red and yellow sky | Photo is rotated 90°; painting is wide landscape | $16,000 (confirmed) |
-| IX | The Way Out | Four figures in rose robes on a pale blue ground framed in deep blue, signed bottom right | Portrait, as painted | **Not yet priced** (sent 5 December with the files) |
+| IX | The Way Out | Four figures in rose robes on a pale blue ground framed in deep blue, signed bottom right | Portrait, as painted | $28,000 (confirmed) |
 | X | New Day | Tall figure with a hoe over the shoulder and a machete in hand, red vest and yellow trousers on blue | Photo is rotated 90°; painting is tall and narrow | $8,000 (confirmed); hung beside Long Day |
 
-The Way Out arrived with the image files and is on the page as "Price on request" until a price is set. In the $12,000 to $19,000 range it adds that much to the totals below.
+All ten works are priced. The Way Out was set at $28,000 on 5 December after a market review: comparable East African originals list at roughly $1,000 to $3,000 on the open market, and the collection is priced on what reaches the programme.
 
 Collection totals with the two originals already listed at $8,000 each:
 
-| | Added by the seven priced works | Full collection (9 priced works) |
+| | Added by the eight new works | Full collection (10 works) |
 |---|---|---|
-| At the confirmed prices | $94,000 | $110,000 |
-| With The Way Out at $12,000 | $106,000 | $122,000 |
-| With The Way Out at $19,000 | $113,000 | $129,000 |
+| At the confirmed prices | $122,000 | $138,000 |
 
 The page copy "Two works, $8,000 each" and the single-price Offer blocks no longer hold: every original needs its own price on the page and in the Product schema.
 
@@ -53,7 +51,7 @@ Two things to settle on the images themselves:
 
 | # | Decision | Recommended default |
 |---|---|---|
-| 1 | How many additional originals, and at what price | Settled for nine of ten works (section 1b), $94,000 added; The Way Out still to price |
+| 1 | How many additional originals, and at what price | Settled for all ten works (section 1b), $122,000 added |
 | 2 | Who the artist is and what they are paid | See the three scenarios in section 3 |
 | 3 | Who pays shipping, crating and insurance | Buyer pays at cost, quoted by email, so it never dilutes the payout |
 | 4 | How buyers pay | Bank transfer or invoice (near-zero fees) rather than card (about 3%) |
@@ -66,6 +64,7 @@ Buyer pays shipping, bank transfer (assumption: $0 fees). If card payments are a
 
 | Painting | Price | Artist donates (100%) | 30% to artist (70%) | 50/50 (50%) |
 |---|---|---|---|---|
+| The Way Out | $28,000 | $28,000 | $19,600 | $14,000 |
 | Under the Baobabs | $19,000 | $19,000 | $13,300 | $9,500 |
 | Standing Together | $17,000 | $17,000 | $11,900 | $8,500 |
 | Pride | $16,000 | $16,000 | $11,200 | $8,000 |
@@ -73,10 +72,9 @@ Buyer pays shipping, bank transfer (assumption: $0 fees). If card payments are a
 | Leaving | $12,000 | $12,000 | $8,400 | $6,000 |
 | Long Day | $8,000 | $8,000 | $5,600 | $4,000 |
 | New Day | $8,000 | $8,000 | $5,600 | $4,000 |
-| The Way Out | to price | | | |
-| **Seven priced new works** | **$94,000** | **$94,000** | **$65,800** | **$47,000** |
+| **Eight new works** | **$122,000** | **$122,000** | **$85,400** | **$61,000** |
 | Morning Dance and Evening Dance | $16,000 | $16,000 | $11,200 | $8,000 |
-| **Full collection (priced)** | **$110,000** | **$110,000** | **$77,000** | **$55,000** |
+| **Full collection** | **$138,000** | **$138,000** | **$96,600** | **$69,000** |
 
 Recommendation: fix one scenario for the whole collection and publish the percentage on the page ("70% of every sale goes to the programme" or "100%"). A single stated share is easier to defend than a per-painting deal, and buyers of an $8,000 work will ask.
 
@@ -104,12 +102,12 @@ Replace $1,500 with the real package cost and the table updates: survivors per p
 
 ## 5. What the collection funds
 
-Survivors funded if every priced work sells, at a package cost of **$1,500 per survivor (assumption)** and the confirmed prices in section 1b.
+Survivors funded if every work sells, at a package cost of **$1,500 per survivor (assumption)** and the confirmed prices in section 1b.
 
 | | Artist donates | 30% to artist | 50/50 |
 |---|---|---|---|
-| Seven priced new works ($94,000) | 62 | 43 | 31 |
-| Full priced collection ($110,000) | 73 | 51 | 36 |
+| Eight new works ($122,000) | 81 | 56 | 40 |
+| Full collection ($138,000) | 92 | 64 | 46 |
 
 Each $300 registration fee adds a fifth of a survivor at that package cost, so five placements fund one more.
 
