@@ -129,15 +129,17 @@
       radial-gradient(26% 44% at 38% 54%, rgba(243, 227, 179, 0.17), transparent 72%),
       radial-gradient(26% 44% at 62% 54%, rgba(243, 227, 179, 0.17), transparent 72%);
   }
-  /* A salon hang: every work shares a rail height, its width follows the canvas */
-  .wall { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: clamp(2rem, 4vw, 3.5rem) clamp(1.25rem, 3vw, 2.75rem); max-width: 74rem; margin: 0 auto; }
-  .original { --h: clamp(16rem, 40vw, 27rem); --fp: clamp(7px, 1.1vw, 14px); --mp: clamp(8px, 1.6vw, 20px); flex: 0 1 auto; width: min(calc(var(--h) * var(--ar) + 2 * var(--fp) + 2 * var(--mp)), 100%); text-align: center; }
-  .original.wide { --h: clamp(9rem, 22vw, 15rem); }
+  /* The wall: two pairs hung together, then one work at a time */
+  .wall { display: flex; flex-direction: column; align-items: center; gap: clamp(3rem, 6vw, 5.5rem); max-width: 74rem; margin: 0 auto; }
+  .pair { display: flex; justify-content: center; align-items: flex-end; gap: clamp(1rem, 3vw, 2.75rem); width: 100%; }
+  .original { --h: min(72vh, 40rem); --fp: clamp(7px, 1.1vw, 14px); --mp: clamp(8px, 1.6vw, 20px); flex: 0 1 auto; width: min(calc(var(--h) * var(--ar) + 2 * var(--fp) + 2 * var(--mp)), 100%); text-align: center; }
+  .original.wide { --h: min(44vh, 24rem); }
+  .pair .original { --h: clamp(16rem, 42vw, 30rem); max-width: calc(50% - clamp(0.5rem, 1.5vw, 1.375rem)); }
   .original .frame { padding: var(--fp); }
   .original .mat { padding: var(--mp); }
-  .original figcaption { padding-top: 1rem; }
-  .original .title { font-family: var(--display); font-style: italic; font-size: 1.3rem; line-height: 1.2; }
-  .original .price { font-family: var(--display); font-size: 1.35rem; display: block; margin-top: 0.1rem; }
+  .original figcaption { padding-top: 1.1rem; }
+  .original .title { font-family: var(--display); font-style: italic; font-size: 1.6rem; line-height: 1.2; }
+  .original .price { font-family: var(--display); font-size: 1.4rem; display: block; margin-top: 0.1rem; }
   .frame { padding: clamp(7px, 1.1vw, 14px); background: var(--gilt); box-shadow: 0 3.5rem 5rem -2rem rgba(10, 2, 20, 0.85), 0 0 0 1px rgba(29, 11, 51, 0.6), inset 0 0 0 1px rgba(255, 255, 255, 0.35), inset 0 0 0 5px rgba(143, 106, 30, 0.35); }
   .mat { padding: clamp(8px, 1.6vw, 20px); background: var(--ivory); box-shadow: inset 0 0 0 1px rgba(29, 11, 51, 0.2), inset 0 3px 10px rgba(29, 11, 51, 0.18); }
   .slot { position: relative; overflow: hidden; }
@@ -192,6 +194,8 @@
     .covers li:nth-child(n+3) { border-top: 1px solid rgba(217, 183, 106, 0.3); }
     .covers li:last-child { grid-column: 1 / -1; }
     .row { grid-template-columns: 1fr 1fr; }
+    .pair .original .title { font-size: 1.15rem; }
+    .pair .original .price { font-size: 1.15rem; }
     .print:nth-child(5) { grid-column: 1 / -1; width: 50%; justify-self: center; }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -298,6 +302,7 @@
       </div>
 
       <div class="wall">
+        <div class="pair">
         <figure class="original" style="--ar: 0.404">
           <div class="frame"><div class="mat"><div class="slot">
             <img src="painting-1.jpg" alt="A dancer in a feathered skirt and cuffs, painted in black on a yellow and green ground, arms raised mid-step">
@@ -311,6 +316,23 @@
           </div></div></div>
           <figcaption><div class="title">Original II</div><span class="price gold-text">$8,000</span></figcaption>
         </figure>
+        </div>
+
+        <div class="pair">
+        <figure class="original" style="--ar: 0.298">
+          <div class="frame"><div class="mat"><div class="slot">
+            <img src="painting-6.jpg" alt="A tall figure with a hoe over one shoulder, painted in black and white on grey with splattered strokes" loading="lazy">
+          </div></div></div>
+          <figcaption><div class="title">The Worker</div><span class="price gold-text">$8,000</span></figcaption>
+        </figure>
+
+        <figure class="original" style="--ar: 0.270">
+          <div class="frame"><div class="mat"><div class="slot">
+            <img src="painting-10.jpg" alt="A tall figure with a hoe over one shoulder and a machete in hand, in a red vest and yellow trousers on a blue ground" loading="lazy">
+          </div></div></div>
+          <figcaption><div class="title">The Worker II</div><span class="price gold-text">$8,000</span></figcaption>
+        </figure>
+        </div>
 
         <figure class="original" style="--ar: 1.395">
           <div class="frame"><div class="mat"><div class="slot">
@@ -333,19 +355,6 @@
           <figcaption><div class="title">Woman in Red</div><span class="price gold-text">$12,000</span></figcaption>
         </figure>
 
-        <figure class="original" style="--ar: 0.298">
-          <div class="frame"><div class="mat"><div class="slot">
-            <img src="painting-6.jpg" alt="A tall figure with a hoe over one shoulder, painted in black and white on grey with splattered strokes" loading="lazy">
-          </div></div></div>
-          <figcaption><div class="title">The Worker</div><span class="price gold-text">$8,000</span></figcaption>
-        </figure>
-        <figure class="original" style="--ar: 0.270">
-          <div class="frame"><div class="mat"><div class="slot">
-            <img src="painting-10.jpg" alt="A tall figure with a hoe over one shoulder and a machete in hand, in a red vest and yellow trousers on a blue ground" loading="lazy">
-          </div></div></div>
-          <figcaption><div class="title">The Worker II</div><span class="price gold-text">$8,000</span></figcaption>
-        </figure>
-
         <figure class="original" style="--ar: 0.351">
           <div class="frame"><div class="mat"><div class="slot">
             <img src="painting-7.jpg" alt="Two tall Maasai figures in pink and white with beaded collars, on a crimson ground" loading="lazy">
@@ -366,7 +375,6 @@
           </div></div></div>
           <figcaption><div class="title">Four Figures in Blue</div><span class="price gold-text">Price on request</span></figcaption>
         </figure>
-
       </div>
       <p class="to-buy">To buy an original, email <a href="mailto:info@hirewilliam.com">info@hirewilliam.com</a></p>
     </div>
