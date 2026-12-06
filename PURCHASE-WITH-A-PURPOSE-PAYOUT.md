@@ -28,7 +28,7 @@ Pricing confirmed 5 December: the two Worker canvases are $8,000 each; the other
 | V | Kwaheri (Goodbye) | Profile of a woman in a red dress, black skin, white beads and earring, on an orange-to-red ground | Photo is rotated 90°; painting is portrait | $12,000 (confirmed) |
 | VI | Mkulima (The Farmer) | Black-and-white figure with a hoe over the shoulder, splatter strokes on grey | Photo is rotated 90°; painting is tall and narrow | $8,000 (confirmed) |
 | VII | Pamoja (Together) | Two tall Maasai figures in pink and white, beaded, on a crimson ground | Photo was upside down; corrected | $17,000 (confirmed) |
-| VIII | Simba (Lion) | Lion and lioness among acacia trees under a pale sun, red and yellow sky | Photo is rotated 90°; painting is wide landscape | $16,000 (confirmed) |
+| VIII | Pride | Lion and lioness among acacia trees under a pale sun, red and yellow sky | Photo is rotated 90°; painting is wide landscape | $16,000 (confirmed) |
 | IX | Tumaini (Hope) | Four figures in rose robes on a pale blue ground framed in deep blue, signed bottom right | Portrait, as painted | $28,000 (confirmed) |
 | X | Jembe na Panga (Hoe and Machete) | Tall figure with a hoe over the shoulder and a machete in hand, red vest and yellow trousers on blue | Photo is rotated 90°; painting is tall and narrow | $8,000 (confirmed); hung beside Mkulima (The Farmer) |
 
@@ -45,7 +45,7 @@ The page copy "Two works, $8,000 each" and the single-price Offer blocks no long
 Two things to settle on the images themselves:
 
 - **Files:** the photos came through chat, not as files. Drop the six originals into `public/art/` (or this folder) so they can be rotated, cropped and sized like the existing `painting-1.jpg` and `painting-2.jpg`.
-- **Frame shape:** the originals section only fits tall 2:5 works. Chini ya Mibuyu (Under the Baobabs) and Simba (Lion) are landscapes and will need either their own wide frame style or a rework of the originals grid (section 7).
+- **Frame shape:** the originals section only fits tall 2:5 works. Chini ya Mibuyu (Under the Baobabs) and Pride are landscapes and will need either their own wide frame style or a rework of the originals grid (section 7).
 
 ## 2. Decisions the payout plan depends on
 
@@ -67,7 +67,7 @@ Buyer pays shipping, bank transfer (assumption: $0 fees). If card payments are a
 | Tumaini (Hope) | $28,000 | $28,000 | $19,600 | $14,000 |
 | Chini ya Mibuyu (Under the Baobabs) | $19,000 | $19,000 | $13,300 | $9,500 |
 | Pamoja (Together) | $17,000 | $17,000 | $11,900 | $8,500 |
-| Simba (Lion) | $16,000 | $16,000 | $11,200 | $8,000 |
+| Pride | $16,000 | $16,000 | $11,200 | $8,000 |
 | Dada Watatu (Three Sisters) | $14,000 | $14,000 | $9,800 | $7,000 |
 | Kwaheri (Goodbye) | $12,000 | $12,000 | $8,400 | $6,000 |
 | Mkulima (The Farmer) | $8,000 | $8,000 | $5,600 | $4,000 |
@@ -136,7 +136,7 @@ Also worth adding while in there: a title, medium, dimensions and year per origi
 
 ## 8. Open questions to settle before publishing
 
-1. Titles were set on 6 December, Swahili with the English meaning beneath (Ngoma (The Dance), Kayamba (The Rattle), Mkulima (The Farmer), Jembe na Panga (Hoe and Machete), Chini ya Mibuyu (Under the Baobabs), Dada Watatu (Three Sisters), Kwaheri (Goodbye), Pamoja (Together), Simba (Lion), Tumaini (Hope)).
+1. Titles were set on 6 December, Swahili with the English meaning beneath (Ngoma (The Dance), Kayamba (The Rattle), Mkulima (The Farmer), Jembe na Panga (Hoe and Machete), Chini ya Mibuyu (Under the Baobabs), Dada Watatu (Three Sisters), Kwaheri (Goodbye), Pamoja (Together), Pride, Tumaini (Hope)).
 2. Artist name and payout scenario (section 3).
 3. Real per-survivor package cost and bucket split (section 4).
 4. Whether the originals should carry dimensions and medium on the page.

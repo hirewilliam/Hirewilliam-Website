@@ -90,7 +90,7 @@ Engineers hold current certification, work with AI tooling daily, are vetted on 
 
 **The Purchase With a Purpose programme by HireWilliam** (formerly will.i.am) is a HireWilliam art programme that funds **AI training and job placement for survivors of gender-based violence in Africa**. Page: https://hirewilliam.com/art/
 
-- Ten original works of African art, **from $8,000 to $28,000**: Ngoma (The Dance) $8,000, Kayamba (The Rattle) $8,000, Chini ya Mibuyu (Under the Baobabs) $19,000, Dada Watatu (Three Sisters) $14,000, Kwaheri (Goodbye) $12,000, Mkulima (The Farmer) $8,000, Jembe na Panga (Hoe and Machete) $8,000, Pamoja (Together) $17,000, Simba (Lion) $16,000, Tumaini (Hope) $28,000
+- Ten original works of African art, **from $8,000 to $28,000**: Ngoma (The Dance) $8,000, Kayamba (The Rattle) $8,000, Chini ya Mibuyu (Under the Baobabs) $19,000, Dada Watatu (Three Sisters) $14,000, Kwaheri (Goodbye) $12,000, Mkulima (The Farmer) $8,000, Jembe na Panga (Hoe and Machete) $8,000, Pamoja (Together) $17,000, Pride $16,000, Tumaini (Hope) $28,000
 - Five AI art prints, **$80 each**: Threshold, The Mantle, She Is Many, Mended, Phoenix
 - Every piece is sold by email: info@hirewilliam.com
 - Every sale helps cover a survivor's training, resources, feeding scheme, study guides and equipment
