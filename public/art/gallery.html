@@ -131,10 +131,21 @@
   }
   /* The wall: two pairs hung together, then one work at a time */
   .wall { display: flex; flex-direction: column; align-items: center; gap: clamp(3rem, 6vw, 5.5rem); max-width: 74rem; margin: 0 auto; }
-  .pair { display: flex; justify-content: center; align-items: flex-end; gap: clamp(1rem, 3vw, 2.75rem); width: 100%; }
+  /* A pair: frames on one grid row, captions on the next, so a wrapped title never lifts a frame */
+  .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(1rem, 3vw, 2.75rem); align-items: end; width: 100%; }
+  .pair .original { display: contents; }
+  .pair .original > .frame, .pair .original > figcaption { width: min(calc(var(--h) * var(--ar) + 2 * var(--fp) + 2 * var(--mp)), 100%); }
+  .pair .original > figcaption { align-self: start; }
+  .pair .original:nth-child(1) > * { justify-self: end; }
+  .pair .original:nth-child(2) > * { justify-self: start; }
+  .pair .original:nth-child(1) > .frame { grid-area: 1 / 1; }
+  .pair .original:nth-child(1) > figcaption { grid-area: 2 / 1; }
+  .pair .original:nth-child(2) > .frame { grid-area: 1 / 2; }
+  .pair .original:nth-child(2) > figcaption { grid-area: 2 / 2; }
+  .pair .original .title { font-size: 1.35rem; }
   .original { --h: min(72vh, 40rem); --fp: clamp(7px, 1.1vw, 14px); --mp: clamp(8px, 1.6vw, 20px); flex: 0 1 auto; width: min(calc(var(--h) * var(--ar) + 2 * var(--fp) + 2 * var(--mp)), 100%); text-align: center; }
   .original.wide { --h: min(44vh, 24rem); }
-  .pair .original { --h: clamp(16rem, 42vw, 30rem); max-width: calc(50% - clamp(0.5rem, 1.5vw, 1.375rem)); }
+  .pair .original { --h: clamp(16rem, 42vw, 30rem); }
   .original .frame { padding: var(--fp); }
   .original .mat { padding: var(--mp); }
   .original figcaption { padding-top: 1.1rem; }
