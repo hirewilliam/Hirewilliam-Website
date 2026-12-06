@@ -151,6 +151,7 @@
   .original figcaption { padding-top: 1.1rem; }
   .original .title { font-family: var(--display); font-style: italic; font-size: 1.6rem; line-height: 1.2; }
   .original .price { font-family: var(--display); font-size: 1.4rem; display: block; margin-top: 0.1rem; }
+  .original .meaning { font-family: var(--sans); font-weight: 400; font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--mist); opacity: 0.85; margin-top: 0.3rem; }
   .frame { padding: clamp(7px, 1.1vw, 14px); background: var(--gilt); box-shadow: 0 3.5rem 5rem -2rem rgba(10, 2, 20, 0.85), 0 0 0 1px rgba(29, 11, 51, 0.6), inset 0 0 0 1px rgba(255, 255, 255, 0.35), inset 0 0 0 5px rgba(143, 106, 30, 0.35); }
   .mat { padding: clamp(8px, 1.6vw, 20px); background: var(--ivory); box-shadow: inset 0 0 0 1px rgba(29, 11, 51, 0.2), inset 0 3px 10px rgba(29, 11, 51, 0.18); }
   .slot { position: relative; overflow: hidden; }
@@ -207,6 +208,7 @@
     .row { grid-template-columns: 1fr 1fr; }
     .pair .original .title { font-size: 1.15rem; }
     .pair .original .price { font-size: 1.15rem; }
+    .pair .original .meaning { font-size: 0.62rem; letter-spacing: 0.18em; }
     .print:nth-child(5) { grid-column: 1 / -1; width: 50%; justify-self: center; }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -318,14 +320,14 @@
           <div class="frame"><div class="mat"><div class="slot">
             <img src="painting-1.jpg" alt="A dancer in a feathered skirt and cuffs, painted in black on a yellow and green ground, arms raised mid-step">
           </div></div></div>
-          <figcaption><div class="title">Morning Dance</div><span class="price gold-text">$8,000</span></figcaption>
+          <figcaption><div class="title">Ngoma</div><div class="meaning">The Dance</div><span class="price gold-text">$8,000</span></figcaption>
         </figure>
 
         <figure class="original" style="--ar: 0.401">
           <div class="frame"><div class="mat"><div class="slot">
             <img src="painting-2.jpg" alt="A dancer in a blue top and feathered skirt holding a rattle, painted in black on a red, orange and green ground">
           </div></div></div>
-          <figcaption><div class="title">Evening Dance</div><span class="price gold-text">$8,000</span></figcaption>
+          <figcaption><div class="title">Kayamba</div><div class="meaning">The Rattle</div><span class="price gold-text">$8,000</span></figcaption>
         </figure>
         </div>
 
@@ -334,14 +336,14 @@
           <div class="frame"><div class="mat"><div class="slot">
             <img src="painting-6.jpg" alt="A tall figure with a hoe over one shoulder, painted in black and white on grey with splattered strokes" loading="lazy">
           </div></div></div>
-          <figcaption><div class="title">Long Day</div><span class="price gold-text">$8,000</span></figcaption>
+          <figcaption><div class="title">Mkulima</div><div class="meaning">The Farmer</div><span class="price gold-text">$8,000</span></figcaption>
         </figure>
 
         <figure class="original" style="--ar: 0.270">
           <div class="frame"><div class="mat"><div class="slot">
             <img src="painting-10.jpg" alt="A tall figure with a hoe over one shoulder and a machete in hand, in a red vest and yellow trousers on a blue ground" loading="lazy">
           </div></div></div>
-          <figcaption><div class="title">New Day</div><span class="price gold-text">$8,000</span></figcaption>
+          <figcaption><div class="title">Jembe na Panga</div><div class="meaning">Hoe and Machete</div><span class="price gold-text">$8,000</span></figcaption>
         </figure>
         </div>
 
@@ -349,42 +351,42 @@
           <div class="frame"><div class="mat"><div class="slot">
             <img src="painting-3.jpg" alt="Two baobab trees over thatched huts, a watchtower and villagers, under a green, yellow and orange sky" loading="lazy">
           </div></div></div>
-          <figcaption><div class="title">Under the Baobabs</div><span class="price gold-text">$19,000</span></figcaption>
+          <figcaption><div class="title">Chini ya Mibuyu</div><div class="meaning">Under the Baobabs</div><span class="price gold-text">$19,000</span></figcaption>
         </figure>
 
         <figure class="original" style="--ar: 0.687">
           <div class="frame"><div class="mat"><div class="slot">
             <img src="painting-4.jpg" alt="Three figures in green, blue and yellow robes with red sashes and beaded collars, on a black ground" loading="lazy">
           </div></div></div>
-          <figcaption><div class="title">Three Sisters</div><span class="price gold-text">$14,000</span></figcaption>
+          <figcaption><div class="title">Dada Watatu</div><div class="meaning">Three Sisters</div><span class="price gold-text">$14,000</span></figcaption>
         </figure>
 
         <figure class="original" style="--ar: 0.707">
           <div class="frame"><div class="mat"><div class="slot">
             <img src="painting-5.jpg" alt="A woman seen from behind in a red dress, with a white earring, beads and bangles, on an orange and red ground" loading="lazy">
           </div></div></div>
-          <figcaption><div class="title">Leaving</div><span class="price gold-text">$12,000</span></figcaption>
+          <figcaption><div class="title">Kwaheri</div><div class="meaning">Goodbye</div><span class="price gold-text">$12,000</span></figcaption>
         </figure>
 
         <figure class="original" style="--ar: 0.351">
           <div class="frame"><div class="mat"><div class="slot">
             <img src="painting-7.jpg" alt="Two tall Maasai figures in pink and white with beaded collars, on a crimson ground" loading="lazy">
           </div></div></div>
-          <figcaption><div class="title">Standing Together</div><span class="price gold-text">$17,000</span></figcaption>
+          <figcaption><div class="title">Pamoja</div><div class="meaning">Together</div><span class="price gold-text">$17,000</span></figcaption>
         </figure>
 
         <figure class="original wide" style="--ar: 3.059">
           <div class="frame"><div class="mat"><div class="slot">
             <img src="painting-8.jpg" alt="A lion and lioness walking among acacia trees under a pale sun, with a red and yellow sky" loading="lazy">
           </div></div></div>
-          <figcaption><div class="title">Pride</div><span class="price gold-text">$16,000</span></figcaption>
+          <figcaption><div class="title">Simba</div><div class="meaning">Lion</div><span class="price gold-text">$16,000</span></figcaption>
         </figure>
 
         <figure class="original" style="--ar: 0.694">
           <div class="frame"><div class="mat"><div class="slot">
             <img src="painting-9.jpg" alt="Four figures in rose robes standing on a pale blue ground framed in deep blue" loading="lazy">
           </div></div></div>
-          <figcaption><div class="title">The Way Out</div><span class="price gold-text">$28,000</span></figcaption>
+          <figcaption><div class="title">Tumaini</div><div class="meaning">Hope</div><span class="price gold-text">$28,000</span></figcaption>
         </figure>
       </div>
       <p class="to-buy">To buy an original, email <a href="mailto:info@hirewilliam.com">info@hirewilliam.com</a></p>

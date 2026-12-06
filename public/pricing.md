@@ -16,7 +16,7 @@ Both tiers are billed month to month and include one dedicated AI-fluent, certif
 
 Page: https://hirewilliam.com/art/
 
-- **Original works of African art**, ten one-of-a-kind works: Morning Dance $8,000, Evening Dance $8,000, Under the Baobabs $19,000, Three Sisters $14,000, Leaving $12,000, Long Day $8,000, New Day $8,000, Standing Together $17,000, Pride $16,000, The Way Out $28,000
+- **Original works of African art**, ten one-of-a-kind works: Ngoma (The Dance) $8,000, Kayamba (The Rattle) $8,000, Chini ya Mibuyu (Under the Baobabs) $19,000, Dada Watatu (Three Sisters) $14,000, Kwaheri (Goodbye) $12,000, Mkulima (The Farmer) $8,000, Jembe na Panga (Hoe and Machete) $8,000, Pamoja (Together) $17,000, Simba (Lion) $16,000, Tumaini (Hope) $28,000
 - **AI art prints**: $80 each (five prints: Threshold, The Mantle, She Is Many, Mended, Phoenix)
 
 Every piece is sold by email to info@hirewilliam.com. Proceeds fund the Purchase With a Purpose programme by HireWilliam: AI training and job placement for survivors of gender-based violence in Africa. The programme was formerly named will.i.am.

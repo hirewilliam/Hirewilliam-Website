@@ -8,8 +8,8 @@ Source of truth: `public/art/gallery.html` (the framed gallery), `seo/art-static
 
 | Item | Qty | Price | Status on site |
 |---|---|---|---|
-| Morning Dance (dancer, yellow and green ground) | 1 | $8,000 | InStock |
-| Evening Dance (dancer, red, orange and green ground) | 1 | $8,000 | InStock |
+| Ngoma (The Dance) (dancer, yellow and green ground) | 1 | $8,000 | InStock |
+| Kayamba (The Rattle) (dancer, red, orange and green ground) | 1 | $8,000 | InStock |
 | Prints: Threshold, The Mantle, She Is Many, Mended, Phoenix | 5 titles | $80 each | InStock, no edition limit stated |
 | Engineer placement registration fee | per placement | $300 | "donated in full" to the programme |
 
@@ -17,22 +17,22 @@ Maximum from the originals as listed: **$16,000**. Every page says proceeds "hel
 
 ## 1b. The six additional paintings (sent 5 December 2026)
 
-Titles set 5 December; descriptions from the photos. Signatures are visible on five of the six; the artist names need confirming before they go on the page. Orientation notes matter because the gallery frame crops to a tall 2:5 slot.
+Swahili titles with English meanings set 6 December; descriptions from the photos. Signatures are visible on five of the six; the artist names need confirming before they go on the page. Orientation notes matter because the gallery frame crops to a tall 2:5 slot.
 
 Pricing confirmed 5 December: the two Worker canvases are $8,000 each; the other works range from $12,000 to $28,000.
 
 | # | Working title | What it shows | Photo orientation | Price |
 |---|---|---|---|---|
-| III | Under the Baobabs | Baobab trees over two thatched huts, a watchtower, villagers, birds, sunset sky in green, yellow and orange | Landscape, as painted | $19,000 (confirmed) |
-| IV | Three Sisters | Three figures in green, blue and yellow robes with red sashes on a black ground | Photo is rotated 90°; painting is portrait | $14,000 (confirmed) |
-| V | Leaving | Profile of a woman in a red dress, black skin, white beads and earring, on an orange-to-red ground | Photo is rotated 90°; painting is portrait | $12,000 (confirmed) |
-| VI | Long Day | Black-and-white figure with a hoe over the shoulder, splatter strokes on grey | Photo is rotated 90°; painting is tall and narrow | $8,000 (confirmed) |
-| VII | Standing Together | Two tall Maasai figures in pink and white, beaded, on a crimson ground | Photo was upside down; corrected | $17,000 (confirmed) |
-| VIII | Pride | Lion and lioness among acacia trees under a pale sun, red and yellow sky | Photo is rotated 90°; painting is wide landscape | $16,000 (confirmed) |
-| IX | The Way Out | Four figures in rose robes on a pale blue ground framed in deep blue, signed bottom right | Portrait, as painted | $28,000 (confirmed) |
-| X | New Day | Tall figure with a hoe over the shoulder and a machete in hand, red vest and yellow trousers on blue | Photo is rotated 90°; painting is tall and narrow | $8,000 (confirmed); hung beside Long Day |
+| III | Chini ya Mibuyu (Under the Baobabs) | Baobab trees over two thatched huts, a watchtower, villagers, birds, sunset sky in green, yellow and orange | Landscape, as painted | $19,000 (confirmed) |
+| IV | Dada Watatu (Three Sisters) | Three figures in green, blue and yellow robes with red sashes on a black ground | Photo is rotated 90°; painting is portrait | $14,000 (confirmed) |
+| V | Kwaheri (Goodbye) | Profile of a woman in a red dress, black skin, white beads and earring, on an orange-to-red ground | Photo is rotated 90°; painting is portrait | $12,000 (confirmed) |
+| VI | Mkulima (The Farmer) | Black-and-white figure with a hoe over the shoulder, splatter strokes on grey | Photo is rotated 90°; painting is tall and narrow | $8,000 (confirmed) |
+| VII | Pamoja (Together) | Two tall Maasai figures in pink and white, beaded, on a crimson ground | Photo was upside down; corrected | $17,000 (confirmed) |
+| VIII | Simba (Lion) | Lion and lioness among acacia trees under a pale sun, red and yellow sky | Photo is rotated 90°; painting is wide landscape | $16,000 (confirmed) |
+| IX | Tumaini (Hope) | Four figures in rose robes on a pale blue ground framed in deep blue, signed bottom right | Portrait, as painted | $28,000 (confirmed) |
+| X | Jembe na Panga (Hoe and Machete) | Tall figure with a hoe over the shoulder and a machete in hand, red vest and yellow trousers on blue | Photo is rotated 90°; painting is tall and narrow | $8,000 (confirmed); hung beside Mkulima (The Farmer) |
 
-All ten works are priced. The Way Out was set at $28,000 on 5 December after a market review: comparable East African originals list at roughly $1,000 to $3,000 on the open market, and the collection is priced on what reaches the programme.
+All ten works are priced. Tumaini (Hope) was set at $28,000 on 5 December after a market review: comparable East African originals list at roughly $1,000 to $3,000 on the open market, and the collection is priced on what reaches the programme.
 
 Collection totals with the two originals already listed at $8,000 each:
 
@@ -45,7 +45,7 @@ The page copy "Two works, $8,000 each" and the single-price Offer blocks no long
 Two things to settle on the images themselves:
 
 - **Files:** the photos came through chat, not as files. Drop the six originals into `public/art/` (or this folder) so they can be rotated, cropped and sized like the existing `painting-1.jpg` and `painting-2.jpg`.
-- **Frame shape:** the originals section only fits tall 2:5 works. Under the Baobabs and Pride are landscapes and will need either their own wide frame style or a rework of the originals grid (section 7).
+- **Frame shape:** the originals section only fits tall 2:5 works. Chini ya Mibuyu (Under the Baobabs) and Simba (Lion) are landscapes and will need either their own wide frame style or a rework of the originals grid (section 7).
 
 ## 2. Decisions the payout plan depends on
 
@@ -64,16 +64,16 @@ Buyer pays shipping, bank transfer (assumption: $0 fees). If card payments are a
 
 | Painting | Price | Artist donates (100%) | 30% to artist (70%) | 50/50 (50%) |
 |---|---|---|---|---|
-| The Way Out | $28,000 | $28,000 | $19,600 | $14,000 |
-| Under the Baobabs | $19,000 | $19,000 | $13,300 | $9,500 |
-| Standing Together | $17,000 | $17,000 | $11,900 | $8,500 |
-| Pride | $16,000 | $16,000 | $11,200 | $8,000 |
-| Three Sisters | $14,000 | $14,000 | $9,800 | $7,000 |
-| Leaving | $12,000 | $12,000 | $8,400 | $6,000 |
-| Long Day | $8,000 | $8,000 | $5,600 | $4,000 |
-| New Day | $8,000 | $8,000 | $5,600 | $4,000 |
+| Tumaini (Hope) | $28,000 | $28,000 | $19,600 | $14,000 |
+| Chini ya Mibuyu (Under the Baobabs) | $19,000 | $19,000 | $13,300 | $9,500 |
+| Pamoja (Together) | $17,000 | $17,000 | $11,900 | $8,500 |
+| Simba (Lion) | $16,000 | $16,000 | $11,200 | $8,000 |
+| Dada Watatu (Three Sisters) | $14,000 | $14,000 | $9,800 | $7,000 |
+| Kwaheri (Goodbye) | $12,000 | $12,000 | $8,400 | $6,000 |
+| Mkulima (The Farmer) | $8,000 | $8,000 | $5,600 | $4,000 |
+| Jembe na Panga (Hoe and Machete) | $8,000 | $8,000 | $5,600 | $4,000 |
 | **Eight new works** | **$122,000** | **$122,000** | **$85,400** | **$61,000** |
-| Morning Dance and Evening Dance | $16,000 | $16,000 | $11,200 | $8,000 |
+| Ngoma (The Dance) and Kayamba (The Rattle) | $16,000 | $16,000 | $11,200 | $8,000 |
 | **Full collection** | **$138,000** | **$138,000** | **$96,600** | **$69,000** |
 
 Recommendation: fix one scenario for the whole collection and publish the percentage on the page ("70% of every sale goes to the programme" or "100%"). A single stated share is easier to defend than a per-painting deal, and buyers of an $8,000 work will ask.
@@ -136,7 +136,7 @@ Also worth adding while in there: a title, medium, dimensions and year per origi
 
 ## 8. Open questions to settle before publishing
 
-1. Titles were set on 5 December (Morning Dance, Evening Dance, Long Day, New Day, Under the Baobabs, Three Sisters, Leaving, Standing Together, Pride, The Way Out).
+1. Titles were set on 6 December, Swahili with the English meaning beneath (Ngoma (The Dance), Kayamba (The Rattle), Mkulima (The Farmer), Jembe na Panga (Hoe and Machete), Chini ya Mibuyu (Under the Baobabs), Dada Watatu (Three Sisters), Kwaheri (Goodbye), Pamoja (Together), Simba (Lion), Tumaini (Hope)).
 2. Artist name and payout scenario (section 3).
 3. Real per-survivor package cost and bucket split (section 4).
 4. Whether the originals should carry dimensions and medium on the page.
