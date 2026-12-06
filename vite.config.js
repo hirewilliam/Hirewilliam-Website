@@ -190,7 +190,15 @@ function routedPages() {
   }
 }
 
+// Stamped into the bundle at build time and appended to the framed gallery's
+// URL, so every deploy gives the iframe a URL the browser has never cached.
+// GitHub Pages serves /art/gallery.html with max-age=600, and browsers keep an
+// iframe document on a plain reload, so without this a returning visitor could
+// see a stale gallery inside a fresh app shell.
+const BUILD_ID = new Date().toISOString().replace(/[-:T]/g, '').slice(0, 14)
+
 export default defineConfig({
   plugins: [react(), routedPages()],
   base: '/',
+  define: { __BUILD_ID__: JSON.stringify(BUILD_ID) },
 })

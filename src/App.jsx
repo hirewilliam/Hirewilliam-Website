@@ -2277,7 +2277,7 @@ function ArtView() {
   return (
     <div style={{ flex: 1, minHeight: 0, display: "flex", overflow: "hidden", background: "#260D46" }}>
       <iframe
-        src="/art/gallery.html"
+        src={`/art/gallery.html?v=${__BUILD_ID__}`}
         title="Purchase With a Purpose"
         style={{ flex: 1, width: "100%", height: "100%", border: 0, padding: 0, margin: 0, display: "block", background: "#260D46" }}
       />
