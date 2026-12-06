@@ -299,7 +299,7 @@
   </url>
   <url>
     <loc>https://hirewilliam.com/art/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -311,6 +311,46 @@
       <image:loc>https://hirewilliam.com/art/painting-2.jpg</image:loc>
       <image:title>Original II</image:title>
       <image:caption>Original work of African art: a dancer in a blue top and feathered skirt holding a rattle, painted in black on a red, orange and green ground</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hirewilliam.com/art/painting-3.jpg</image:loc>
+      <image:title>Village at Dusk</image:title>
+      <image:caption>Original work of African art: two baobab trees over thatched huts, a watchtower and villagers, under a green, yellow and orange sky</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hirewilliam.com/art/painting-4.jpg</image:loc>
+      <image:title>Three Robed Figures</image:title>
+      <image:caption>Original work of African art: three figures in green, blue and yellow robes with red sashes and beaded collars, on a black ground</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hirewilliam.com/art/painting-5.jpg</image:loc>
+      <image:title>Woman in Red</image:title>
+      <image:caption>Original work of African art: a woman seen from behind in a red dress, with a white earring, beads and bangles, on an orange and red ground</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hirewilliam.com/art/painting-6.jpg</image:loc>
+      <image:title>The Worker</image:title>
+      <image:caption>Original work of African art: a tall figure with a hoe over one shoulder, painted in black and white on grey with splattered strokes</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hirewilliam.com/art/painting-7.jpg</image:loc>
+      <image:title>Two Maasai</image:title>
+      <image:caption>Original work of African art: two tall Maasai figures in pink and white with beaded collars, on a crimson ground</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hirewilliam.com/art/painting-8.jpg</image:loc>
+      <image:title>Lions at Sunset</image:title>
+      <image:caption>Original work of African art: a lion and lioness walking among acacia trees under a pale sun, with a red and yellow sky</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hirewilliam.com/art/painting-9.jpg</image:loc>
+      <image:title>Four Figures in Blue</image:title>
+      <image:caption>Original work of African art: four figures in rose robes standing on a pale blue ground framed in deep blue</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hirewilliam.com/art/painting-10.jpg</image:loc>
+      <image:title>The Worker II</image:title>
+      <image:caption>Original work of African art: a tall figure with a hoe over one shoulder and a machete in hand, in a red vest and yellow trousers on a blue ground</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://hirewilliam.com/art/print-1.jpg</image:loc>

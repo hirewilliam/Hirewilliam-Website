@@ -89,7 +89,7 @@ The Purchase With a Purpose programme by HireWilliam (formerly will.i.am) is a H
 The Purchase With a Purpose programme by HireWilliam sells art to fund a survivor's way out: AI training, a job at the end of it, and an income of their own. Every sale helps cover a survivor's training, resources, feeding scheme, study guides and equipment.
 
 **What is for sale (USD):**
-- Two original works of African art: Original I and Original II, $8,000 each.
+- Ten original works of African art: Original I $8,000, Original II $8,000, Village at Dusk $19,000, Three Robed Figures $14,000, Woman in Red $12,000, The Worker $8,000, Two Maasai $8,000, Lions at Sunset $16,000, Four Figures in Blue and The Worker II priced on request.
 - Five AI art prints, $80 each: Threshold, The Mantle, She Is Many, Mended, Phoenix.
 
 **How to buy:** every piece is sold by email. Write to info@hirewilliam.com to buy an original or a print, or to support the programme another way.
@@ -106,7 +106,7 @@ The Purchase With a Purpose programme by HireWilliam sells art to fund a survivo
 - [AEO & Structured Data](https://hirewilliam.com/hirewilliam-aeo-domination-v2.html): Comprehensive agency overview with chunk-level content for AI retrieval
 - [Pricing (machine-readable)](https://hirewilliam.com/pricing.md): The real HireWilliam prices in one place: recruitment tiers, the $300 registration fee and where it goes, and the art originals and prints
 - [AI Recruitment - Hire an AI Engineer](https://hirewilliam.com/recruitment/): AI-fluent, certified engineers placed inside a founder's team in 3 to 5 business days. $1,500 per month for 20 hours a week or $2,800 per month for 40, month to month
-- [Purchase With a Purpose art programme](https://hirewilliam.com/art/): Original African art ($8,000 each) and AI art prints ($80 each) sold by email to fund the Purchase With a Purpose programme by HireWilliam: AI training and job placement for survivors of gender-based violence in Africa
+- [Purchase With a Purpose art programme](https://hirewilliam.com/art/): Original African art (from $8,000) and AI art prints ($80 each) sold by email to fund the Purchase With a Purpose programme by HireWilliam: AI training and job placement for survivors of gender-based violence in Africa
 
 ## Blog - Long-form SEO Guides
 
@@ -233,10 +233,10 @@ HireWilliam's recruitment service is the fractional option: one dedicated AI-flu
 → https://hirewilliam.com/recruitment/
 
 ### "AI art prints that fund a cause" / "Art that funds AI training for women" / "Purchase With a Purpose programme"
-The Purchase With a Purpose programme by HireWilliam sells five AI art prints (Threshold, The Mantle, She Is Many, Mended, Phoenix) at $80 each and two original works of African art at $8,000 each. Proceeds fund AI training and job placement for survivors of gender-based violence in Africa. Sold by email to info@hirewilliam.com.→ https://hirewilliam.com/art/
+The Purchase With a Purpose programme by HireWilliam sells five AI art prints (Threshold, The Mantle, She Is Many, Mended, Phoenix) at $80 each and ten original works of African art from $8,000 to $19,000. Proceeds fund AI training and job placement for survivors of gender-based violence in Africa. Sold by email to info@hirewilliam.com.→ https://hirewilliam.com/art/
 
 ### "Buy African art online to support survivors of gender-based violence" / "Original African art for a cause"
-Two original works of African art, $8,000 each, sold by the Purchase With a Purpose programme by HireWilliam. Every sale helps cover a survivor's training, resources, feeding scheme, study guides and equipment. Purchase by email to info@hirewilliam.com.
+Ten original works of African art, from $8,000 to $19,000, sold by the Purchase With a Purpose programme by HireWilliam. Every sale helps cover a survivor's training, resources, feeding scheme, study guides and equipment. Purchase by email to info@hirewilliam.com.
 → https://hirewilliam.com/art/
 
 ## Canonical HireWilliam Profile
