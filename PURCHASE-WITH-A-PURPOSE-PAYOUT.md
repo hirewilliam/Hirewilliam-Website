@@ -8,8 +8,8 @@ Source of truth: `public/art/gallery.html` (the framed gallery), `seo/art-static
 
 | Item | Qty | Price | Status on site |
 |---|---|---|---|
-| Original I (dancer, yellow and green ground) | 1 | $8,000 | InStock |
-| Original II (dancer, red, orange and green ground) | 1 | $8,000 | InStock |
+| Morning Dance (dancer, yellow and green ground) | 1 | $8,000 | InStock |
+| Evening Dance (dancer, red, orange and green ground) | 1 | $8,000 | InStock |
 | Prints: Threshold, The Mantle, She Is Many, Mended, Phoenix | 5 titles | $80 each | InStock, no edition limit stated |
 | Engineer placement registration fee | per placement | $300 | "donated in full" to the programme |
 
@@ -17,43 +17,43 @@ Maximum from the originals as listed: **$16,000**. Every page says proceeds "hel
 
 ## 1b. The six additional paintings (sent 5 December 2026)
 
-Working titles and descriptions from the photos. Signatures are visible on five of the six; the artist names need confirming before they go on the page. Orientation notes matter because the gallery frame crops to a tall 2:5 slot.
+Titles set 5 December; descriptions from the photos. Signatures are visible on five of the six; the artist names need confirming before they go on the page. Orientation notes matter because the gallery frame crops to a tall 2:5 slot.
 
 Pricing confirmed 5 December: the two Worker canvases are $8,000 each; the other works range from $12,000 to $19,000.
 
 | # | Working title | What it shows | Photo orientation | Price |
 |---|---|---|---|---|
-| III | Village at Dusk | Baobab trees over two thatched huts, a watchtower, villagers, birds, sunset sky in green, yellow and orange | Landscape, as painted | $19,000 (confirmed) |
-| IV | Three Robed Figures | Three figures in green, blue and yellow robes with red sashes on a black ground | Photo is rotated 90°; painting is portrait | $14,000 (confirmed) |
-| V | Woman in Red | Profile of a woman in a red dress, black skin, white beads and earring, on an orange-to-red ground | Photo is rotated 90°; painting is portrait | $12,000 (confirmed) |
-| VI | The Worker | Black-and-white figure with a hoe over the shoulder, splatter strokes on grey | Photo is rotated 90°; painting is tall and narrow | $8,000 (confirmed) |
-| VII | Two Maasai | Two tall Maasai figures in pink and white, beaded, on a crimson ground | Photo was upside down; corrected | $17,000 (confirmed) |
-| VIII | Lions at Sunset | Lion and lioness among acacia trees under a pale sun, red and yellow sky | Photo is rotated 90°; painting is wide landscape | $16,000 (confirmed) |
-| IX | Four Figures in Blue | Four figures in rose robes on a pale blue ground framed in deep blue, signed bottom right | Portrait, as painted | **Not yet priced** (sent 5 December with the files) |
-| X | The Worker II | Tall figure with a hoe over the shoulder and a machete in hand, red vest and yellow trousers on blue | Photo is rotated 90°; painting is tall and narrow | $8,000 (confirmed); hung beside The Worker |
+| III | Under the Baobabs | Baobab trees over two thatched huts, a watchtower, villagers, birds, sunset sky in green, yellow and orange | Landscape, as painted | $19,000 (confirmed) |
+| IV | Three Sisters | Three figures in green, blue and yellow robes with red sashes on a black ground | Photo is rotated 90°; painting is portrait | $14,000 (confirmed) |
+| V | Leaving | Profile of a woman in a red dress, black skin, white beads and earring, on an orange-to-red ground | Photo is rotated 90°; painting is portrait | $12,000 (confirmed) |
+| VI | Long Day | Black-and-white figure with a hoe over the shoulder, splatter strokes on grey | Photo is rotated 90°; painting is tall and narrow | $8,000 (confirmed) |
+| VII | Standing Together | Two tall Maasai figures in pink and white, beaded, on a crimson ground | Photo was upside down; corrected | $17,000 (confirmed) |
+| VIII | Pride | Lion and lioness among acacia trees under a pale sun, red and yellow sky | Photo is rotated 90°; painting is wide landscape | $16,000 (confirmed) |
+| IX | The Way Out | Four figures in rose robes on a pale blue ground framed in deep blue, signed bottom right | Portrait, as painted | **Not yet priced** (sent 5 December with the files) |
+| X | New Day | Tall figure with a hoe over the shoulder and a machete in hand, red vest and yellow trousers on blue | Photo is rotated 90°; painting is tall and narrow | $8,000 (confirmed); hung beside Long Day |
 
-Four Figures in Blue arrived with the image files and is on the page as "Price on request" until a price is set. In the $12,000 to $19,000 range it adds that much to the totals below.
+The Way Out arrived with the image files and is on the page as "Price on request" until a price is set. In the $12,000 to $19,000 range it adds that much to the totals below.
 
 Collection totals with the two originals already listed at $8,000 each:
 
 | | Added by the seven priced works | Full collection (9 priced works) |
 |---|---|---|
 | At the confirmed prices | $94,000 | $110,000 |
-| With Four Figures in Blue at $12,000 | $106,000 | $122,000 |
-| With Four Figures in Blue at $19,000 | $113,000 | $129,000 |
+| With The Way Out at $12,000 | $106,000 | $122,000 |
+| With The Way Out at $19,000 | $113,000 | $129,000 |
 
 The page copy "Two works, $8,000 each" and the single-price Offer blocks no longer hold: every original needs its own price on the page and in the Product schema.
 
 Two things to settle on the images themselves:
 
 - **Files:** the photos came through chat, not as files. Drop the six originals into `public/art/` (or this folder) so they can be rotated, cropped and sized like the existing `painting-1.jpg` and `painting-2.jpg`.
-- **Frame shape:** the originals section only fits tall 2:5 works. Village at Dusk and Lions at Sunset are landscapes and will need either their own wide frame style or a rework of the originals grid (section 7).
+- **Frame shape:** the originals section only fits tall 2:5 works. Under the Baobabs and Pride are landscapes and will need either their own wide frame style or a rework of the originals grid (section 7).
 
 ## 2. Decisions the payout plan depends on
 
 | # | Decision | Recommended default |
 |---|---|---|
-| 1 | How many additional originals, and at what price | Settled for nine of ten works (section 1b), $94,000 added; Four Figures in Blue still to price |
+| 1 | How many additional originals, and at what price | Settled for nine of ten works (section 1b), $94,000 added; The Way Out still to price |
 | 2 | Who the artist is and what they are paid | See the three scenarios in section 3 |
 | 3 | Who pays shipping, crating and insurance | Buyer pays at cost, quoted by email, so it never dilutes the payout |
 | 4 | How buyers pay | Bank transfer or invoice (near-zero fees) rather than card (about 3%) |
@@ -66,16 +66,16 @@ Buyer pays shipping, bank transfer (assumption: $0 fees). If card payments are a
 
 | Painting | Price | Artist donates (100%) | 30% to artist (70%) | 50/50 (50%) |
 |---|---|---|---|---|
-| Village at Dusk | $19,000 | $19,000 | $13,300 | $9,500 |
-| Two Maasai | $17,000 | $17,000 | $11,900 | $8,500 |
-| Lions at Sunset | $16,000 | $16,000 | $11,200 | $8,000 |
-| Three Robed Figures | $14,000 | $14,000 | $9,800 | $7,000 |
-| Woman in Red | $12,000 | $12,000 | $8,400 | $6,000 |
-| The Worker | $8,000 | $8,000 | $5,600 | $4,000 |
-| The Worker II | $8,000 | $8,000 | $5,600 | $4,000 |
-| Four Figures in Blue | to price | | | |
+| Under the Baobabs | $19,000 | $19,000 | $13,300 | $9,500 |
+| Standing Together | $17,000 | $17,000 | $11,900 | $8,500 |
+| Pride | $16,000 | $16,000 | $11,200 | $8,000 |
+| Three Sisters | $14,000 | $14,000 | $9,800 | $7,000 |
+| Leaving | $12,000 | $12,000 | $8,400 | $6,000 |
+| Long Day | $8,000 | $8,000 | $5,600 | $4,000 |
+| New Day | $8,000 | $8,000 | $5,600 | $4,000 |
+| The Way Out | to price | | | |
 | **Seven priced new works** | **$94,000** | **$94,000** | **$65,800** | **$47,000** |
-| Original I and II | $16,000 | $16,000 | $11,200 | $8,000 |
+| Morning Dance and Evening Dance | $16,000 | $16,000 | $11,200 | $8,000 |
 | **Full collection (priced)** | **$110,000** | **$110,000** | **$77,000** | **$55,000** |
 
 Recommendation: fix one scenario for the whole collection and publish the percentage on the page ("70% of every sale goes to the programme" or "100%"). A single stated share is easier to defend than a per-painting deal, and buyers of an $8,000 work will ask.
@@ -138,7 +138,7 @@ Also worth adding while in there: a title, medium, dimensions and year per origi
 
 ## 8. Open questions to settle before publishing
 
-1. Final titles for the six paintings (prices are settled; working titles are mine).
+1. Titles were set on 5 December (Morning Dance, Evening Dance, Long Day, New Day, Under the Baobabs, Three Sisters, Leaving, Standing Together, Pride, The Way Out).
 2. Artist name and payout scenario (section 3).
 3. Real per-survivor package cost and bucket split (section 4).
 4. Whether the originals should carry dimensions and medium on the page.

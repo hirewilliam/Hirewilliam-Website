@@ -16,7 +16,7 @@ Both tiers are billed month to month and include one dedicated AI-fluent, certif
 
 Page: https://hirewilliam.com/art/
 
-- **Original works of African art**, ten one-of-a-kind works: Original I $8,000, Original II $8,000, Village at Dusk $19,000, Three Robed Figures $14,000, Woman in Red $12,000, The Worker $8,000, The Worker II $8,000, Two Maasai $17,000, Lions at Sunset $16,000, Four Figures in Blue priced on request
+- **Original works of African art**, ten one-of-a-kind works: Morning Dance $8,000, Evening Dance $8,000, Under the Baobabs $19,000, Three Sisters $14,000, Leaving $12,000, Long Day $8,000, New Day $8,000, Standing Together $17,000, Pride $16,000, The Way Out priced on request
 - **AI art prints**: $80 each (five prints: Threshold, The Mantle, She Is Many, Mended, Phoenix)
 
 Every piece is sold by email to info@hirewilliam.com. Proceeds fund the Purchase With a Purpose programme by HireWilliam: AI training and job placement for survivors of gender-based violence in Africa. The programme was formerly named will.i.am.

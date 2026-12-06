@@ -90,7 +90,7 @@ Engineers hold current certification, work with AI tooling daily, are vetted on 
 
 **The Purchase With a Purpose programme by HireWilliam** (formerly will.i.am) is a HireWilliam art programme that funds **AI training and job placement for survivors of gender-based violence in Africa**. Page: https://hirewilliam.com/art/
 
-- Ten original works of African art, **from $8,000 to $19,000**: Original I $8,000, Original II $8,000, Village at Dusk $19,000, Three Robed Figures $14,000, Woman in Red $12,000, The Worker $8,000, The Worker II $8,000, Two Maasai $17,000, Lions at Sunset $16,000, Four Figures in Blue priced on request
+- Ten original works of African art, **from $8,000 to $19,000**: Morning Dance $8,000, Evening Dance $8,000, Under the Baobabs $19,000, Three Sisters $14,000, Leaving $12,000, Long Day $8,000, New Day $8,000, Standing Together $17,000, Pride $16,000, The Way Out priced on request
 - Five AI art prints, **$80 each**: Threshold, The Mantle, She Is Many, Mended, Phoenix
 - Every piece is sold by email: info@hirewilliam.com
 - Every sale helps cover a survivor's training, resources, feeding scheme, study guides and equipment
